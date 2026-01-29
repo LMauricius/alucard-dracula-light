@@ -1,5 +1,5 @@
 
-## Color Palette
+! Color Palette
 282A36
 6272A4
 44475A
@@ -13,7 +13,7 @@ F1FA8C
 BD93F9
 FF79C6
 
-## ANSI Color Palette
+! ANSI Color Palette
 21222C
 FF5555
 50FA7B
@@ -31,14 +31,14 @@ FF92DF
 A4FFFF
 FFFFFF
 
-## UI Color Palette
+! UI Color Palette
 343746
 424450
 343746
 21222C
 191A21
 
-### Functional Colors
+!# Functional Colors
 DE5735
 A39514
 089108
