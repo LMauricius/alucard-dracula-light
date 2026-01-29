@@ -996,7 +996,7 @@
 				"punctuation.definition.string.end"
 			],
 			"settings": {
-				"foreground": "#E9F284"
+				"foreground": "#747b0d"
 			}
 		},
 		{
@@ -1006,7 +1006,7 @@
 				"punctuation.support.type.property-name.end"
 			],
 			"settings": {
-				"foreground": "#8BE9FE"
+				"foreground": "#016174"
 			}
 		},
 		{
