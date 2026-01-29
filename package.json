@@ -1,0 +1,21 @@
+{
+    "name": "alucard-dracula-light",
+    "displayName": "Alucard - Dracula light",
+    "description": "A light theme for Visual Studio Code following the Dracula theme specification",
+    "version": "0.0.1",
+    "engines": {
+        "vscode": "^1.46.0"
+    },
+    "categories": [
+        "Themes"
+    ],
+    "contributes": {
+        "themes": [
+            {
+                "label": "Alucard - Dracula light",
+                "uiTheme": "vs",
+                "path": "./themes/Alucard - Dracula light-color-theme.json"
+            }
+        ]
+    }
+}
